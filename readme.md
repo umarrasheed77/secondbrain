@@ -561,7 +561,9 @@ This project helped explore:
 # 👨‍💻 Author
 
 ## Abhishek Singh
+## Umar Rasheed
 ## Aditya Raj
+
 
 AI Enthusiast • Full Stack Developer • Problem Solver
 ---
